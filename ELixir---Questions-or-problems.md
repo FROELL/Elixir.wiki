@@ -4,7 +4,7 @@ Questions or problems:
 
 To execute module integrated interactive at PowerShell
 
-Problems detected:
+One problem:
 1 - Execute the cammand iex at terminal PowerShell 
 c:\users\fbr> iex
 cmdlet Invoke-Expression at command pipeline position 1
