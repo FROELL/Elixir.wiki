@@ -36,4 +36,4 @@ Now execute interactive integrated PowerShell
 Soluction:
 c:\User\fbr> iex.bat -S mix
 
-used normally 
+Let's go stady.
