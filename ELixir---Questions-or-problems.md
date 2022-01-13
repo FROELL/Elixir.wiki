@@ -1,6 +1,6 @@
 Welcome to the Elixir wiki soluctions the problems at Windows 11!
 
-Questions and problems:
+Questions or problems:
 
 To execute module integrated interactive at PowerShell
 
