@@ -30,8 +30,10 @@ vscode + PowerShell = Command (mix)
 c:\Users\fbr> mix new Sum_List
 Documents created "Sum_List"
 
-Now execute integrated interactive PowerShell
+Now execute interactive integrated PowerShell
 
 
 Soluction:
 c:\User\fbr> iex.bat -S mix
+
+used normally 
