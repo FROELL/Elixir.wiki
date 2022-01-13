@@ -21,9 +21,11 @@ iex(1)>
 Ushushauashu, after many hours, Let's go...
 Now study
 
+//-----------------------------------------------------------//
+
 Second problem:
 
-vscode + mix
+vscode + PowerShell = Command (mix)
 
 c:\Users\fbr> mix new Sum_List
 Documents created "Sum_List"
