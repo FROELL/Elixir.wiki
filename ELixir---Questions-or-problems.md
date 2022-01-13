@@ -6,7 +6,9 @@ To execute module integrated interactive at PowerShell
 
 One problem:
 
-Execute the cammand iex at terminal PowerShell 
+Execute the cammand iex at terminal PowerShell
+
+Result: 
 c:\users\fbr> iex
 cmdlet Invoke-Expression at command pipeline position 1
 Supply values for the following parameters:
@@ -24,15 +26,16 @@ Now study
 
 //-----------------------------------------------------------//
 
-Second problem:
-
 vscode + PowerShell = Command (mix)
+
+Now execute interactive integrated PowerShell
 
 c:\Users\fbr> mix new Sum_List
 Documents created "Sum_List"
 
-Now execute interactive integrated PowerShell
-
+Second problem:
+c:\User\fbr> iex -S mix
+Invoke-Expression
 
 Soluction:
 c:\User\fbr> iex.bat -S mix
