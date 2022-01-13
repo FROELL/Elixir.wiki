@@ -5,13 +5,14 @@ Questions or problems:
 To execute module integrated interactive at PowerShell
 
 One problem:
-1 - Execute the cammand iex at terminal PowerShell 
+
+Execute the cammand iex at terminal PowerShell 
 c:\users\fbr> iex
 cmdlet Invoke-Expression at command pipeline position 1
 Supply values for the following parameters:
 Command:
 
-Soluction to vscode windows 11:
+Soluction:
 
 Execute command PowerShell 'iex.bat'
 c:\users\fbr> iex.bat
